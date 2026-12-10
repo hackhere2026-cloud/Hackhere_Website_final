@@ -205,7 +205,7 @@ export default function EventDetailPage() {
             </h2>
             <div className="space-y-4 text-[#4A5568] text-base leading-relaxed font-light">
               <p className="whitespace-pre-line">{event.aboutLong || event.description}</p>
-              {event.type !== "Bootcamp" && (
+              {event.type !== "Bootcamp" && event.id !== "trivora" && (
                 <p>
                   Builders receive continuous 1-on-1 sprint checkpoints with principal engineers, API starter kits, compute credits, and deployment sandboxes to turn concepts into verified code.
                 </p>
@@ -241,19 +241,19 @@ export default function EventDetailPage() {
                 <>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#FF2D5D] shrink-0 mt-0.5" />
-                    <span>Squads range from 2 to 4 registered builders.</span>
+                    <span>{event.id === "trivora" ? "Teams consist of 1–4 registered builders." : "Squads range from 2 to 4 registered builders."}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#FF2D5D] shrink-0 mt-0.5" />
-                    <span>All code must be committed to public GitHub repos during sprint hours.</span>
+                    <span>{event.id === "trivora" ? "Original code must be built during the sprint." : "All code must be committed to public GitHub repos during sprint hours."}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#FF2D5D] shrink-0 mt-0.5" />
-                    <span>Working live deployments & 2-min demo videos required.</span>
+                    <span>{event.id === "trivora" ? "Live mentor checkpoints throughout the sprint." : "Working live deployments & 2-min demo videos required."}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#FF2D5D] shrink-0 mt-0.5" />
-                    <span>Evaluated on technical depth, problem-solution fit, and UI finish.</span>
+                    <span>{event.id === "trivora" ? "Working prototype demo required for jury evaluation." : "Evaluated on technical depth, problem-solution fit, and UI finish."}</span>
                   </li>
                 </>
               )}
@@ -315,10 +315,42 @@ export default function EventDetailPage() {
       {/* ========================================================= */}
       {/* 5. HOURLY AGENDA / INTERACTIVE TIMELINE                   */}
       {/* ========================================================= */}
+      {event.registrationTimeline?.length > 0 && (
       <section className="py-24 max-w-[1400px] w-full mx-auto px-6 sm:px-12 space-y-12">
         <div className="max-w-3xl space-y-3">
           <span className="text-xs font-mono uppercase tracking-[0.25em] text-[#FF2D5D] font-bold">
-            {event.type === "Bootcamp" ? "PROGRAM TIMELINE" : "TIMELINE & RUN OF SHOW"}
+            REGISTRATION TIMELINE
+          </span>
+          <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#080B10]">
+            Registration Timeline
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {event.registrationTimeline.map((step, idx) => (
+            <div
+              key={idx}
+              className="bg-white border-2 border-[#DCE8EB] rounded-2xl p-6 space-y-3 shadow-sm hover:border-[#080B10] transition-all"
+            >
+              <span className="text-xs font-mono text-[#FF2D5D] font-bold bg-[#F4FAFB] px-2.5 py-1 rounded-md border border-[#DCE8EB] inline-block">
+                {step.time}
+              </span>
+              <h4 className="text-lg font-serif font-medium text-[#080B10]">
+                {step.title}
+              </h4>
+              <p className="text-xs text-[#4A5568] font-light leading-relaxed font-sans">
+                {step.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+      )}
+
+      <section className="py-24 max-w-[1400px] w-full mx-auto px-6 sm:px-12 space-y-12">
+        <div className="max-w-3xl space-y-3">
+          <span className="text-xs font-mono uppercase tracking-[0.25em] text-[#FF2D5D] font-bold">
+            {event.type === "Bootcamp" ? "PROGRAM TIMELINE" : "HOURLY AGENDA"}
           </span>
           <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#080B10]">
             {event.type === "Bootcamp" ? "Bootcamp Schedule & Progression" : "Hourly Agenda"}
@@ -442,7 +474,7 @@ export default function EventDetailPage() {
                   )}
                   {guest.isLocked && (
                     <span className="inline-block mt-2 text-[10px] font-mono text-[#8CA2AD] uppercase tracking-wider bg-[#F4FAFB] px-2.5 py-1 rounded-full border border-[#DCE8EB]">
-                      Revealing Soon
+                      {event.category === "completed" ? "Details Not Published" : "Revealing Soon"}
                     </span>
                   )}
                 </div>
@@ -455,7 +487,7 @@ export default function EventDetailPage() {
       {/* ========================================================= */}
       {/* 7.5 CORE TEAM ORGANIZERS                                  */}
       {/* ========================================================= */}
-      {event.organizers && event.organizers.length > 0 && (
+      {event.category !== "completed" && event.organizers && event.organizers.length > 0 && (
         <section className="py-24 bg-white border-y border-[#DCE8EB] w-full">
           <div className="max-w-[1400px] w-full mx-auto px-6 sm:px-12 space-y-12">
             <div className="max-w-3xl space-y-3">
@@ -523,7 +555,7 @@ export default function EventDetailPage() {
                     </div>
                   ) : (
                     <div className="h-12 w-full flex items-center justify-center gap-1.5 text-center">
-                      <Lock className="w-4 h-4 text-[#FF2D5D]" />
+                      {sp.isLocked && <Lock className="w-4 h-4 text-[#FF2D5D]" />}
                       <p className="font-serif text-sm font-bold text-[#080B10]">{sp.name}</p>
                     </div>
                   )}
@@ -538,7 +570,7 @@ export default function EventDetailPage() {
       {/* ========================================================= */}
       {/* 9. CINEMATIC EVENT GALLERY                                */}
       {/* ========================================================= */}
-      {event.gallery && event.gallery.length > 0 && (
+      {(event.gallery?.length > 0 || event.showGalleryPlaceholder) && (
         <section className="py-24 max-w-[1400px] w-full mx-auto px-6 sm:px-12 space-y-12">
           <div className="max-w-3xl space-y-3">
             <span className="text-xs font-mono uppercase tracking-[0.25em] text-[#FF2D5D] font-bold">
@@ -549,6 +581,9 @@ export default function EventDetailPage() {
             </h2>
           </div>
 
+          {event.gallery.length === 0 ? (
+            <div className="bg-white border-2 border-[#DCE8EB] rounded-2xl p-8 text-sm text-[#4A5568] font-sans">Event photos will be added when available.</div>
+          ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {event.gallery.map((imgUrl, idx) => (
               <div
@@ -563,6 +598,7 @@ export default function EventDetailPage() {
               </div>
             ))}
           </div>
+          )}
         </section>
       )}
 
