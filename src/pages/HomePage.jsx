@@ -8,7 +8,7 @@ import {
   ExternalLink, Github, Flame
 } from "lucide-react";
 import {
-  eventsData, projectsData, PROGRAMS_LIST,
+  projectsData, PROGRAMS_LIST,
   sponsorsByTier, IMPACT_STATS, HACKHERE_BRAND,
   MOMENTS_FROM_HACKHERE
 } from "../data/hackhereData";
@@ -65,7 +65,7 @@ function RotatingSponsorsSection() {
           PARTNER & SPONSOR ECOSYSTEM
         </span>
         <h2 className="text-3xl sm:text-5xl font-serif font-light text-[#080B10]">
-          Supported by Industry Leaders
+          Our Industry Collaborations
         </h2>
         <p className="text-xs sm:text-sm font-mono text-[#4A5568] max-w-xl mx-auto uppercase tracking-wider">
           Empowering student builders with tools, infrastructure, grants & hiring opportunities
@@ -112,7 +112,18 @@ export default function HomePage() {
   const [activeKeyword, setActiveKeyword] = useState("BUILD");
 
   // Upcoming Flagship Hackathon preview
-  const upcomingEvent = eventsData.find((e) => e.category === "upcoming-hackathon") || eventsData.find((e) => e.id === "hack-the-cloud") || eventsData[0];
+  const upcomingEvent = {
+    status: "Details Locked",
+    title: "OOTY HACKS 2026",
+    description: [
+      "HackHere presents OOTY HACKS — The Summit Expedition, a 24-hour national-level hackathon in the heart of Ooty. Builders will come together to tackle real-world challenges across Forest Intelligence, Wildlife Technology, Predictive AI, Intelligent Simulation, Computer Vision, and Advanced ML.",
+      "Set against the hills of Ooty, this is where technology meets the wild. Build innovative solutions, collaborate with fellow builders, and compete for a ₹1,00,000 prize pool, along with internship and career opportunities."
+    ],
+    date: "18–19 December 2026",
+    location: "Ooty, Tamil Nadu",
+    prizePool: "₹1,00,000",
+    registrationUrl: "https://ootyhacks.hackhere.in/"
+  };
 
   // 2 Featured Showcase Projects
   const featuredProjects = projectsData.slice(0, 2);
@@ -218,9 +229,9 @@ export default function HomePage() {
           <div className="pointer-events-none absolute right-[205px] top-[245px] hidden h-16 w-16 rounded-bl-[32px] border-b-2 border-l-2 border-[#61C8D4] lg:block" />
 
           <motion.div variants={fadeInUp} className="mx-auto mt-16 grid max-w-2xl grid-cols-3 divide-x divide-[#D4E4E8] rounded-2xl border border-white bg-white/80 px-3 py-4 text-center shadow-[0_20px_60px_rgba(8,11,16,0.10)] ring-1 ring-[#DCE8EB] backdrop-blur-xl lg:absolute lg:bottom-7 lg:left-1/2 lg:mt-0 lg:w-[620px] lg:-translate-x-1/2">
-            <div className="px-3"><Users className="mx-auto mb-1 h-4 w-4 text-[#FF2D5D]" /><strong className="block font-serif text-2xl text-[#080B10]">1000+</strong><span className="text-[10px] font-bold uppercase tracking-wider text-[#667B85]">Builders</span></div>
-            <div className="px-3"><Code2 className="mx-auto mb-1 h-4 w-4 text-[#61C8D4]" /><strong className="block font-serif text-2xl text-[#080B10]">3+</strong><span className="text-[10px] font-bold uppercase tracking-wider text-[#667B85]">Live events</span></div>
-            <div className="px-3"><Trophy className="mx-auto mb-1 h-4 w-4 text-[#FF2D5D]" /><strong className="block font-serif text-2xl text-[#080B10]">₹1.80L+</strong><span className="text-[10px] font-bold uppercase tracking-wider text-[#667B85]">Prize ecosystem</span></div>
+            <div className="min-w-0 px-1 sm:px-3"><Users className="mx-auto mb-1 h-4 w-4 text-[#FF2D5D]" /><strong className="block font-serif text-2xl text-[#080B10]">5+</strong><span className="text-[10px] font-bold uppercase tracking-wider text-[#667B85]">Events Hosted</span></div>
+            <div className="min-w-0 px-1 sm:px-3"><Code2 className="mx-auto mb-1 h-4 w-4 text-[#61C8D4]" /><strong className="block font-serif text-2xl text-[#080B10]">3000+</strong><span className="text-[10px] font-bold uppercase tracking-wider text-[#667B85]">Participants</span></div>
+            <div className="min-w-0 px-1 sm:px-3"><Trophy className="mx-auto mb-1 h-4 w-4 text-[#FF2D5D]" /><strong className="block font-serif text-2xl text-[#080B10]">35+</strong><span className="text-[10px] font-bold uppercase tracking-wider text-[#667B85]">Internships Provided</span></div>
           </motion.div>
         </motion.div>
       </section>
@@ -329,9 +340,11 @@ export default function HomePage() {
               <h2 className="text-3xl sm:text-5xl font-serif font-light text-white leading-tight">
                 {upcomingEvent.title}
               </h2>
-              <p className="text-[#8CA2AD] text-base font-light leading-relaxed max-w-2xl">
-                {upcomingEvent.description}
-              </p>
+              {upcomingEvent.description.map((paragraph, index) => (
+                <p key={index} className="text-[#8CA2AD] text-base font-light leading-relaxed max-w-2xl">
+                  {paragraph}
+                </p>
+              ))}
 
               <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#8CA2AD] pt-2">
                 <span className="flex items-center gap-1.5 bg-[#111820] px-3.5 py-2 rounded-xl border border-[#263640] text-white">
@@ -344,19 +357,21 @@ export default function HomePage() {
                 </span>
                 <span className="flex items-center gap-1.5 bg-[#111820] px-3.5 py-2 rounded-xl border border-[#263640] text-[#61C8D4] font-bold">
                   <Trophy className="w-3.5 h-3.5" />
-                  Prize Pool: {upcomingEvent.prizePool || "₹30,000"}
+                  Prize Pool: {upcomingEvent.prizePool}
                 </span>
               </div>
             </div>
 
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
-              <Link
-                to={`/events/${upcomingEvent.id}`}
+              <a
+                href={upcomingEvent.registrationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="bg-[#61C8D4] text-[#080B10] hover:bg-white px-8 py-4 rounded-full font-bold text-xs uppercase tracking-widest transition-all text-center flex items-center justify-center gap-2 shadow-xl"
               >
                 <span>REGISTER FOR EVENT</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </Link>
+              </a>
               <Link
                 to="/events"
                 className="border border-[#263640] text-[#8CA2AD] hover:text-white hover:border-white px-8 py-4 rounded-full font-bold text-xs uppercase tracking-widest transition-colors text-center"
