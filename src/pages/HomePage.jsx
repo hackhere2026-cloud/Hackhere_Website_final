@@ -55,7 +55,8 @@ function RotatingSponsorsSection() {
     { name: "Crystel", image: "/sponsors/WhatsApp Image 2026-07-28 at 9.42.44 PM.jpeg", tier: "Systems Partner" },
     { name: "Quantexa", image: "/sponsors/Quantexa poster (2).png", tier: "Flagship Partner" },
     { name: "Balveontech", image: "/sponsors/intern1.jpeg", tier: "Security Partner" },
-    { name: "Honeycrib", image: "/sponsors/intern 2.jpeg", tier: "Community Partner" }
+    { name: "Honeycrib", image: "/sponsors/intern 2.jpeg", tier: "Community Partner" },
+    { name: "Adaption AI", image: "/sponsors/adaption-ai.png", tier: "AI Credit Partner" }
   ];
 
   return (
