@@ -91,11 +91,35 @@ export default function TeamPage() {
               MEET OUR SQUADS
             </h2>
             <p className="text-base text-[#4A5568] font-light font-sans">
-              Dedicated leads driving each core function across Technical, Design, and Field Work teams.
+              Dedicated leads driving each core function across Core, Technical, Design, and Field Work teams.
             </p>
           </div>
 
           <div className="space-y-16">
+            {/* CORE */}
+            <div className="space-y-6">
+              <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-3">
+                <h3 className="text-2xl font-serif font-light text-[#080B10]">CORE TEAM</h3>
+                <span className="text-xs font-mono text-[#FF2D5D] font-bold">{communityTeams.core.length} MEMBERS</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {communityTeams.core.map((m) => (
+                  <div key={m.id} className="group bg-[#F4FAFB] p-5 rounded-2xl border border-[#DCE8EB] hover:border-[#080B10] transition-all">
+                    <div className="aspect-[3/4] rounded-xl overflow-hidden mb-4 bg-[#EDF5F7]/50 border border-[#DCE8EB] flex items-center justify-center">
+                      {m.image ? (
+                        <img src={m.image} alt={m.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      ) : (
+                        <div className="w-16 h-16 rounded-full bg-white border border-[#DCE8EB] flex items-center justify-center text-[#8CA2AD] shadow-sm">
+                          <User className="w-8 h-8 stroke-[1.5]" />
+                        </div>
+                      )}
+                    </div>
+                    <h4 className="text-lg font-serif font-medium text-[#080B10] tracking-wide">{m.name}</h4>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             {/* TECHNICAL */}
             <div className="space-y-6">
               <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-3">

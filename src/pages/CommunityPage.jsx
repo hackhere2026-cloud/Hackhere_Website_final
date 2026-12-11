@@ -130,7 +130,7 @@ function TeamMemberCard({ member, index, isTech = false }) {
 export default function CommunityPage() {
   const [activeTab, setActiveTab] = useState("ALL");
 
-  const categories = ["ALL", "TECHNICAL", "DESIGN", "FIELD WORK"];
+  const categories = ["ALL", "CORE", "TECHNICAL", "DESIGN", "FIELD WORK"];
 
   const handleScrollToTeam = () => {
     const el = document.getElementById("meet-our-team");
@@ -265,7 +265,7 @@ export default function CommunityPage() {
             </div>
 
             {/* Category Navigation with Subtle Understated Active Line */}
-            <div className="flex items-center gap-4 sm:gap-8 overflow-x-auto pb-2 md:pb-0 font-mono text-xs uppercase tracking-widest font-bold">
+            <div className="flex flex-wrap items-center gap-4 sm:gap-8 pb-2 md:pb-0 font-mono text-xs uppercase tracking-widest font-bold">
               {categories.map((cat) => {
                 const isActive = activeTab === cat;
                 return (
@@ -305,10 +305,27 @@ export default function CommunityPage() {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="space-y-24"
               >
+                {/* CORE TEAM */}
+                <div className="space-y-8">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
+                    <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
+                      CORE TEAM
+                    </h3>
+                    <span className="text-xs font-mono text-[#FF2D5D] font-bold">
+                      {communityTeams.core.length} MEMBERS
+                    </span>
+                  </div>
+                  <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                    {communityTeams.core.map((m, idx) => (
+                      <TeamMemberCard key={m.id} member={m} index={idx} />
+                    ))}
+                  </div>
+                </div>
+
                 {/* A. TECHNICAL TEAM */}
                 <div className="space-y-8">
-                  <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-4">
-                    <div className="flex items-center gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
+                    <div className="flex flex-wrap items-center gap-3">
                       <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
                         TECHNICAL TEAM
                       </h3>
@@ -329,7 +346,7 @@ export default function CommunityPage() {
 
                 {/* B. DESIGN TEAM */}
                 <div className="space-y-8">
-                  <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-4">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
                     <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
                       DESIGN TEAM
                     </h3>
@@ -346,8 +363,8 @@ export default function CommunityPage() {
 
                 {/* C. FIELD WORK TEAM */}
                 <div className="space-y-8">
-                  <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-4">
-                    <div className="flex items-center gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
+                    <div className="flex flex-wrap items-center gap-3">
                       <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
                         FIELD WORK TEAM
                       </h3>
@@ -368,6 +385,32 @@ export default function CommunityPage() {
               </motion.div>
             )}
 
+            {/* TAB: CORE */}
+            {activeTab === "CORE" && (
+              <motion.div
+                key="tab-core"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                className="space-y-8"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
+                  <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
+                    CORE TEAM
+                  </h3>
+                  <span className="text-xs font-mono text-[#FF2D5D] font-bold">
+                    {communityTeams.core.length} MEMBERS
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                  {communityTeams.core.map((m, idx) => (
+                    <TeamMemberCard key={m.id} member={m} index={idx} />
+                  ))}
+                </div>
+              </motion.div>
+            )}
+
             {/* TAB: TECHNICAL */}
             {activeTab === "TECHNICAL" && (
               <motion.div
@@ -378,8 +421,8 @@ export default function CommunityPage() {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="space-y-8"
               >
-                <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-4">
-                  <div className="flex items-center gap-3">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
+                  <div className="flex flex-wrap items-center gap-3">
                     <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
                       TECHNICAL TEAM
                     </h3>
@@ -409,7 +452,7 @@ export default function CommunityPage() {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="space-y-8"
               >
-                <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-4">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
                   <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
                     DESIGN TEAM
                   </h3>
@@ -435,8 +478,8 @@ export default function CommunityPage() {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="space-y-8"
               >
-                <div className="flex items-center justify-between border-b border-[#DCE8EB] pb-4">
-                  <div className="flex items-center gap-3">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#DCE8EB] pb-4">
+                  <div className="flex flex-wrap items-center gap-3">
                     <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#080B10] uppercase tracking-wider">
                       FIELD WORK TEAM
                     </h3>

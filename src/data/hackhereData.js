@@ -1096,36 +1096,36 @@ export const BUILT_AT_HACKHERE_PROJECTS = projectsData.map(p => ({
 // =========================================================================
 export const communityFounders = [
   {
-    id: "01",
-    slot: "FOUNDER 01",
-    name: "Ezhil KK",
-    role: "Founder / Co-Founder",
-    image: "/founders/ezhil-kk.jpeg",
-    linkedin: "https://linkedin.com"
+    "id": "01",
+    "slot": "FOUNDER 01",
+    "name": "Ezhil KK",
+    "role": "Founder & CEO",
+    "image": "/founders/ezhil-kk.jpeg",
+    "linkedin": "https://linkedin.com"
   },
   {
-    id: "02",
-    slot: "FOUNDER 02",
-    name: "K Guru Prakash",
-    role: "Co-Founder & CTO",
-    image: "/founders/guru-prakash.jpeg",
-    linkedin: "https://www.linkedin.com/in/k-guru-prakash-9a4184337/"
+    "id": "02",
+    "slot": "FOUNDER 02",
+    "name": "Rithika S",
+    "role": "Co-Founder & COO",
+    "image": "/founders/rithika-s.jpeg",
+    "linkedin": "https://linkedin.com"
   },
   {
-    id: "03",
-    slot: "FOUNDER 03",
-    name: "Rithika S",
-    role: "Founder / Co-Founder",
-    image: "/founders/rithika-s.jpeg",
-    linkedin: "https://linkedin.com"
+    "id": "03",
+    "slot": "FOUNDER 03",
+    "name": "K Guru Prakash",
+    "role": "Co-Founder & CTO",
+    "image": "/founders/guru-prakash.jpeg",
+    "linkedin": "https://www.linkedin.com/in/k-guru-prakash-9a4184337/"
   },
   {
-    id: "04",
-    slot: "FOUNDER 04",
-    name: "Shubaashree",
-    role: "Founder / Co-Founder",
-    image: "/founders/Shubaashree.jpeg",
-    linkedin: "https://linkedin.com"
+    "id": "04",
+    "slot": "FOUNDER 04",
+    "name": "Shubaashree",
+    "role": "Co-Founder & CFO",
+    "image": "/founders/Shubaashree.jpeg",
+    "linkedin": "https://linkedin.com"
   }
 ];
 
@@ -1145,78 +1145,87 @@ export const foundingTeamData = communityFounders.map(f => ({
 // TEAM DATA STORE (Exactly 2 Photos per Squad Team)
 // =========================================================================
 export const communityTeams = {
-  tech: [
+  "core": [
     {
-      id: "tech-01",
-      name: "MUGESH BABU",
-      image: ""
+      "id": "core-01",
+      "name": "BHARAT",
+      "image": ""
     },
     {
-      id: "tech-02",
-      name: "HARI PRASANTH",
-      image: ""
-    },
-    {
-      id: "tech-03",
-      name: "THARUN K V",
-      image: ""
-    },
-    {
-      id: "tech-04",
-      name: "P MAGESH",
-      image: ""
+      "id": "core-02",
+      "name": "MUGESH",
+      "image": ""
     }
   ],
-  design: [
+  "tech": [
     {
-      id: "design-01",
-      name: "ELAKIYA",
-      image: ""
+      "id": "tech-02",
+      "name": "HARI PRASANTH",
+      "image": ""
     },
     {
-      id: "design-02",
-      name: "BHARATH",
-      image: ""
+      "id": "tech-03",
+      "name": "THARUN K V",
+      "image": ""
     },
     {
-      id: "design-03",
-      name: "NISHANTH",
-      image: ""
-    },
-    {
-      id: "design-04",
-      name: "SREE SAHANA",
-      image: ""
+      "id": "tech-04",
+      "name": "P MAGESH",
+      "image": ""
     }
   ],
-  fieldWork: [
+  "design": [
     {
-      id: "field-01",
-      name: "HARI PRIYAN",
-      image: ""
+      "id": "design-01",
+      "name": "ELAKIYA",
+      "image": ""
     },
     {
-      id: "field-02",
-      name: "PRADEEP",
-      image: ""
+      "id": "design-02",
+      "name": "RESHMA GABRIELLA",
+      "image": ""
     },
     {
-      id: "field-03",
-      name: "SIDDARTH",
-      image: ""
+      "id": "design-03",
+      "name": "NISHANTH",
+      "image": ""
+    },
+    {
+      "id": "design-04",
+      "name": "SREE SAHANA",
+      "image": ""
     }
   ],
-  media: [],
-  volunteers: []
+  "fieldWork": [
+    {
+      "id": "field-01",
+      "name": "HARI PRIYAN",
+      "image": ""
+    },
+    {
+      "id": "field-02",
+      "name": "PRADEEP",
+      "image": ""
+    },
+    {
+      "id": "field-03",
+      "name": "SIDDARTH",
+      "image": ""
+    }
+  ],
+  "media": [],
+  "volunteers": []
 };
 
 export const teamMembersByCategory = {
+  "CORE TEAM": communityTeams.core,
   "TECHNICAL TEAM": communityTeams.tech,
   "DESIGN TEAM": communityTeams.design,
   "FIELD WORK TEAM": communityTeams.fieldWork
 };
 
 export const TEAM_MEMBERS = [
+  ...communityTeams.core,
   ...communityTeams.tech,
   ...communityTeams.design,
   ...communityTeams.fieldWork
