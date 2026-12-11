@@ -24,7 +24,7 @@ export default function EventsPage() {
   ];
 
   const completedHackathons = eventsData.filter((e) => e.category === "completed");
-  const upcomingHackathons = eventsData.filter((e) => e.category === "upcoming-hackathon");
+  const upcomingHackathons = eventsData.filter((e) => e.category === "upcoming-hackathon" && !["hack-the-cloud", "hack-to-hire", "trivora"].includes(e.id));
   const bootcampsList = eventsData.filter((e) => e.type === "Bootcamp" || e.category?.includes("bootcamp"));
 
   // Filtered lists if search query or program filter is entered
@@ -120,10 +120,16 @@ export default function EventsPage() {
             </h2>
           </div>
           <p className="text-xs font-mono text-[#4A5568]">
-            REGISTRATION OPEN • UPCOMING FLAGSHIPS & SPRINT CHALLENGES
+            UPCOMING FLAGSHIPS & SPRINT CHALLENGES
           </p>
         </div>
 
+        {filteredUpcoming.length === 0 ? (
+          <div className="bg-[#080B10] text-white border-2 border-[#263640] rounded-[2.5rem] p-8 sm:p-10 space-y-3 shadow-xl">
+            <h3 className="text-3xl font-serif font-light text-white">{upcomingHackathons.length === 0 ? "Next Flagship Sprint Announcing Soon" : "No matching upcoming hackathons"}</h3>
+            <p className="text-sm font-sans text-[#8CA2AD] font-light">{upcomingHackathons.length === 0 ? "Stay tuned for upcoming event announcements from HackHere." : "Try a different search or program filter."}</p>
+          </div>
+        ) : (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {filteredUpcoming.map((event) => (
             <div
@@ -189,6 +195,7 @@ export default function EventsPage() {
             </div>
           ))}
         </div>
+        )}
       </section>
 
       {/* ========================================================= */}
@@ -364,7 +371,7 @@ export default function EventsPage() {
         subtitle="Register for an upcoming sprint, form your squad, and build solutions that matter."
         ctaText="JOIN NEXT SPRINT"
         ctaLink="/get-started"
-        badge="✦ REGISTRATION OPEN FOR ALL SQUADS"
+        badge="✦ HACKHERE EVENTS & PROGRAMS"
       />
 
     </div>

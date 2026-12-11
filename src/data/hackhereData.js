@@ -162,8 +162,29 @@ export const eventsData = [
       { title: "Internship Opportunities", amount: "Partner Company Offers", badge: "Career Fast-Track" },
       { title: "Goodies & Swag", amount: "Exclusive Merch & Certificates", badge: "All Participants" }
     ],
+    registrationTimeline: [
+      {
+        "time": "April 18, 2026",
+        "title": "Registration Opens",
+        "desc": "Online launch and PPT submission phase begins."
+      },
+      {
+        "time": "April 18 – May 3, 2026",
+        "title": "Team Formation & Registration",
+        "desc": "Teams submit their online pitches for screening on creativity, feasibility, innovation, and impact."
+      },
+      {
+        "time": "May 3, 2026",
+        "title": "Registration Closes",
+        "desc": "End of the published online abstract submission and screening window."
+      },
+      {
+        "time": "After May 3 and before May 9, 2026",
+        "title": "Confirmation & Final Brief",
+        "desc": "Shortlisted teams prepare for the onsite finale; the exact confirmation date is not recorded."
+      }
+    ],
     agenda: [
-      { time: "Round 1 (Apr 18 - May 3)", title: "Launch & Online Abstract Submissions", desc: "PPT Submission & Online screening evaluating creativity, feasibility, innovation, and impact." },
       { time: "May 9 09:00 AM", title: "Venue Check-in & Keynote", desc: "Squads arrive at Intro Works, Nandambakkam, Chennai, check in and receive problem brief." },
       { time: "May 9 10:00 AM", title: "Ideation & Architecture Sprint", desc: "Deep dive into challenge domains (AI, Cyber, Blockchain, DevOps) with mentor guidance." },
       { time: "May 9 12:00 PM", title: "24-Hour Hacking Sprint Commences", desc: "Live code prototyping at venue with continuous technical mentorship." },
@@ -260,8 +281,29 @@ export const eventsData = [
       { title: "Career Tracks & Internships", amount: "Partner Recruitment Fast-Track", badge: "Career Fast-Track" },
       { title: "Goodies & Swag", amount: "National Certificates & Exclusive Merch", badge: "All Participants" }
     ],
+    registrationTimeline: [
+      {
+        "time": "May 11, 2026",
+        "title": "Registration Opens",
+        "desc": "Online abstract submission phase begins."
+      },
+      {
+        "time": "May 11 – June 14, 2026",
+        "title": "Team Formation & Registration",
+        "desc": "Teams submit abstracts for screening on innovation, feasibility, technical approach, and real-world impact."
+      },
+      {
+        "time": "June 14, 2026",
+        "title": "Registration Closes",
+        "desc": "End of the published online abstract submission phase."
+      },
+      {
+        "time": "June 15–18, 2026",
+        "title": "Confirmation & Final Brief",
+        "desc": "Ideation and shortlisting phase; the top 50 teams are selected for the physical finale."
+      }
+    ],
     agenda: [
-      { time: "Phase 1 (May 11 - Jun 14)", title: "Launch & Online Abstract Screening", desc: "Idea / Abstract submission evaluated on Innovation, Feasibility, Technical Approach, and Real-World Impact." },
       { time: "June 20 09:00 AM", title: "Venue Check-in & Keynote Briefing", desc: "Squads arrive at Intro Works, Nandambakkam, Chennai, check in and receive problem briefs." },
       { time: "June 20 10:00 AM", title: "Ideation & Architecture Sprint", desc: "Deep dive into challenge domains (AI, Cyber, Blockchain, Emerging Tech) with mentor guidance." },
       { time: "June 20 12:00 PM", title: "24-Hour Hacking Sprint Commences", desc: "Live code prototyping at venue with continuous technical mentorship." },
@@ -361,8 +403,29 @@ export const eventsData = [
       { title: "Internships & Certifications", amount: "Partner Company Offers & Hedera Certifications", badge: "Career Fast-Track" },
       { title: "Goodies & Swag", amount: "National Certificates & Exclusive Merch", badge: "All Participants" }
     ],
+    registrationTimeline: [
+      {
+        "time": "August 1, 2026",
+        "title": "Registration Opens",
+        "desc": "Online registration opens on Unstop."
+      },
+      {
+        "time": "August 1–20, 2026",
+        "title": "Team Formation & Registration",
+        "desc": "Squads of 1–4 members register on Unstop to secure their slots."
+      },
+      {
+        "time": "August 20, 2026",
+        "title": "Registration Closes",
+        "desc": "End of the published registration phase."
+      },
+      {
+        "time": "August 13–21, 2026",
+        "title": "Confirmation & Final Brief",
+        "desc": "Preparation and ideation window; teams review domains and prepare for the physical sprint. The exact confirmation date is not recorded."
+      }
+    ],
     agenda: [
-      { time: "Phase 1 (Aug 1 - Aug 20)", title: "Launch & Registration on Unstop", desc: "Online registrations and team formation for 1-4 member squads." },
       { time: "August 22 09:00 AM", title: "Venue Check-in & Keynote", desc: "600+ builders arrive at SNS IHUB, Coimbatore, check in, and receive on-the-spot problem brief." },
       { time: "August 22 10:30 AM", title: "Ideation & Architecture Sprint", desc: "Teams deep-dive into challenge domains (AI, Cyber, Blockchain, DevOps) with mentor checkpoints." },
       { time: "August 22 12:00 PM", title: "24-Hour Hacking Sprint Commences", desc: "Live prototype development at venue with continuous technical mentorship." },
@@ -593,82 +656,176 @@ export const eventsData = [
     hideWinningProjects: true
   },
   {
-    id: "trivora",
-    title: "TRIVORA 2026",
-    tagline: "Three Dimensions of Innovation. One Crucible. — The Tri-Track Hackathon",
-    category: "upcoming-hackathon",
-    type: "Hackathon",
-    date: "Dates To Be Announced",
-    location: "Venue To Be Announced",
-    status: "Details Locked",
-    isLocked: true,
-    heroImage: "/trivora/trivora_banner.jpg",
-    registrationUrl: "",
-    description: "TRIVORA 2026 is HackHere's upcoming locked flagship hackathon. Centered across three breakthrough technology frontiers, squads will engineer, innovate, and deploy solutions under real-time industry evaluation. Official dates, venue coordinates, problem statements, and registration timelines are currently locked and will be unveiled soon.",
-    aboutLong: "TRIVORA 2026 is an upcoming high-impact hackathon crucible presented by HackHere. Bringing together ambitious developers, designers, and engineers across three core innovation tracks, squads will build production-grade prototypes under the mentorship of top industry leaders. All dates, venue details, challenge problem statements, jury panel, and prize allocations are currently locked pending official release.",
-    prizePool: "To Be Announced",
-    track: "Tri-Track Innovation",
-    participants: "To Be Announced",
-    venueFull: "Venue Coordinates To Be Unlocked",
-    venueMapUrl: "",
-    stats: [
-      { label: "Sprint Duration", value: "24 Hours" },
-      { label: "Prize Pool", value: "Locked Slot 🔒" },
-      { label: "Challenge Focus", value: "Tri-Track Systems" },
-      { label: "Host City", value: "Announcing Soon" },
-      { label: "Status", value: "Locked" }
-    ],
-    tracks: [
+    "id": "trivora",
+    "title": "TRIVORA",
+    "tagline": "GENAI × CLOUD — The National 24-Hour Hackathon",
+    "category": "completed",
+    "type": "Hackathon",
+    "date": "December 5–6, 2026",
+    "location": "SNS iHUB, Coimbatore",
+    "status": "Completed",
+    "heroImage": "/trivora/trivora_banner.jpg",
+    "websiteUrl": "https://trivora.hackhere.in/",
+    "description": "TRIVORA is a national-level 24-hour GenAI × Cloud hackathon held at SNS iHUB, Coimbatore. 800+ builders competed across GenAI and Cloud domains for a ₹50,000 prize pool, internship opportunities, and partner benefits.",
+    "aboutLong": "TRIVORA a national-level 24-hour GenAI × Cloud hackathon, bringing together 800+ builders at SNS iHUB, Coimbatore. Participants built AI-powered and cloud-enabled solutions while competing for a ₹50,000 prize pool, internship opportunities, and partner benefits.",
+    "prizePool": "₹50,000",
+    "track": "GenAI & Cloud Engineering",
+    "participants": "800+",
+    "venueFull": "SNS iHUB, Coimbatore",
+    "stats": [
       {
-        title: "Track 01: Core Systems & Autonomous AI (Locked)",
-        desc: "Challenge domain scope, problem statements, and technical requirements are currently locked pending official reveal.",
-        isLocked: true,
-        status: "LOCKED DOMAIN"
+        "label": "Prize Pool",
+        "value": "₹50,000"
       },
       {
-        title: "Track 02: Decentralized Web3 & Protocols (Locked)",
-        desc: "Challenge domain scope, problem statements, and technical requirements are currently locked pending official reveal.",
-        isLocked: true,
-        status: "LOCKED DOMAIN"
+        "label": "Duration",
+        "value": "24 Hours"
       },
       {
-        title: "Track 03: Quantum Computing & Deep Tech (Locked)",
-        desc: "Challenge domain scope, problem statements, and technical requirements are currently locked pending official reveal.",
-        isLocked: true,
-        status: "LOCKED DOMAIN"
+        "label": "Mode",
+        "value": "Offline"
+      },
+      {
+        "label": "Venue",
+        "value": "Coimbatore"
+      },
+      {
+        "label": "Participants",
+        "value": "800+"
       }
     ],
-    prizes: [
-      { title: "Grand Champion Cash Pool", amount: "Locked Slot 🔒", badge: "Revealing Soon" },
-      { title: "Direct Hiring & Internship Offers", amount: "Partner Roles 🔒", badge: "Fast-Track" },
-      { title: "Ecosystem Grants & Swag", amount: "Partner Grants 🔒", badge: "All Participants" }
+    "tracks": [
+      {
+        "title": "Generative AI Applications",
+        "desc": "Build practical applications powered by generative AI."
+      },
+      {
+        "title": "Cloud-Native & Scalable Architectures",
+        "desc": "Design resilient, scalable cloud-native systems."
+      },
+      {
+        "title": "Autonomous Agents & RAG Systems",
+        "desc": "Develop autonomous agents and retrieval-augmented generation workflows."
+      },
+      {
+        "title": "AI Infrastructure & DevOps",
+        "desc": "Build and deploy reliable AI infrastructure and automated pipelines."
+      }
     ],
-    agenda: [
-      { time: "Phase 1", title: "Portal Launch & Registration", desc: "Official launch announcement and team registration opening (Unlocking Soon)." },
-      { time: "Phase 2", title: "Problem Statements Release", desc: "Official release of challenge problem statements across all three tracks." },
-      { time: "Phase 3", title: "24-Hour Offline Grand Finale", desc: "24-hour non-stop prototyping sprint with live technical mentorship." },
-      { time: "Phase 4", title: "Stage Pitches & Awards Ceremony", desc: "Live prototype demonstration to jury panel followed by grand awards distribution." }
+    "registrationTimeline": [
+      {
+        "time": "October 8, 2026",
+        "title": "Registration Opens",
+        "desc": "Registrations officially open for teams of 1–4 builders interested in competing in TRIVORA."
+      },
+      {
+        "time": "October 8 – November 30, 2026",
+        "title": "Registration & Payment Verification",
+        "desc": "Teams complete their registration and payment verification to secure their participation in the hackathon."
+      },
+      {
+        "time": "November 30, 2026",
+        "title": "Registration Deadline",
+        "desc": "Final date for teams to complete registration and secure their participation."
+      },
+      {
+        "time": "December 4, 2026",
+        "title": "Participant Onboarding",
+        "desc": "Confirmed teams receive the final event instructions, venue details, guidelines, and preparation information ahead of the hackathon."
+      }
     ],
-    chiefGuests: [
-      { name: "Position Locked", title: "Chief Evaluator & Industry Mentor", company: "To Be Revealed Soon", image: "/images/hackhere-logo.jpeg", isLocked: true },
-      { name: "Position Locked", title: "Technical Director & Hiring Lead", company: "To Be Revealed Soon", image: "/images/hackhere-logo.jpeg", isLocked: true },
-      { name: "Position Locked", title: "Venture Partner & Jury Lead", company: "To Be Revealed Soon", image: "/images/hackhere-logo.jpeg", isLocked: true }
+    "agenda": [
+      {
+        "time": "December 5 — 08:00 AM – 09:30 AM",
+        "title": "Verification & Onboarding",
+        "desc": "On-site participant verification, check-in, team desk allocation, and pre-event onboarding at SNS iHUB, Coimbatore."
+      },
+      {
+        "time": "December 5 — 10:30 AM",
+        "title": "Inauguration & Opening Ceremony",
+        "desc": "Welcome address, official inauguration, introduction to TRIVORA, partner acknowledgements, event guidelines, and final instructions for participants."
+      },
+      {
+        "time": "December 5 — 11:30 AM",
+        "title": "Hackathon Begins",
+        "desc": "The 24-hour hacking sprint officially begins. Teams start building their GenAI × Cloud solutions with access to technical resources, APIs, and mentor support."
+      },
+      {
+        "time": "December 5 — 07:00 PM",
+        "title": "Round 1 — Project Evaluation",
+        "desc": "Teams present their progress and working solutions for the first round of evaluation. Judges assess the projects based on innovation, technical execution, problem-solution fit, and overall progress."
+      },
+      {
+        "time": "December 6 — 12:30 PM",
+        "title": "Round 2 — Final Evaluation",
+        "desc": "The Top 20 teams advance to the final evaluation round and present their completed solutions to the jury for the final ranking."
+      },
+      {
+        "time": "December 6 — 02:00 PM",
+        "title": "Results & Closing Ceremony",
+        "desc": "The final results are announced, followed by winner recognition, certificates, partner acknowledgements, and the official closing of TRIVORA."
+      }
     ],
-    organizers: [
-      { name: "Ezhil K K", role: "CEO", image: "/images/ezhil.jpg.jpeg", linkedin: "https://www.linkedin.com/in/ezhilkathirvelan/" },
-      { name: "K Guru Prakash", role: "CTO", image: "/images/guru.jpg.jpeg", linkedin: "https://www.linkedin.com/in/k-guru-prakash-9a4184337/" },
-      { name: "Rithika S", role: "COO", image: "/images/rithika.jpg.jpeg", linkedin: "https://www.linkedin.com/in/rithika-somasundaram/" },
-      { name: "Shubaashree S", role: "CMO", image: "/images/shubaashree.jpg.jpeg", linkedin: "https://www.linkedin.com/in/shubaashreesureshbabu/" }
+    "prizes": [
+      {
+        "title": "Grand Cash Prize Pool",
+        "amount": "₹50,000",
+        "badge": "Main Pool"
+      },
+      {
+        "title": "Stipend-Based Internships",
+        "amount": "UptoSkills — Top 3 Teams",
+        "badge": "Career Fast-Track"
+      },
+      {
+        "title": "Adaption AI Credits",
+        "amount": "1,250 credits via referral; $1,000 credits + 3 months Builder per member of top 2 teams",
+        "badge": "AI Credit Partner"
+      },
+      {
+        "title": "SkillTune Learning Benefits",
+        "amount": "5-day workshop for all; free courses for top 3 teams; discounted courses for others",
+        "badge": "Learning Partner"
+      }
     ],
-    sponsors: [
-      { name: "Maestrominds", tier: "Powered By", logo: "Maestrominds", color: "#FF6C37", image: "/images/sponsors/maestrominds.png" },
-      { name: "Partner Slot Locked", tier: "Title Sponsor Partner", logo: "Locked", color: "#61C8D4", isLocked: true },
-      { name: "Partner Slot Locked", tier: "Ecosystem Partner", logo: "Locked", color: "#61C8D4", isLocked: true },
-      { name: "HackHere", tier: "Presenting Partner", logo: "HackHere", color: "#FF2D5D", image: "/images/sponsors/hackhere.png" }
+    "chiefGuests": [
+      {
+        "name": "Jury Details TBD",
+        "title": "Technical Evaluators",
+        "company": "Details not yet published",
+        "isLocked": true
+      },
+      {
+        "name": "Guest Details TBD",
+        "title": "Chief Guests",
+        "company": "Details not yet published",
+        "isLocked": true
+      }
     ],
-    gallery: [],
-    winnerProjectIds: [],
-    hideWinningProjects: true
+    "sponsors": [
+      {
+        "name": "Adaption AI",
+        "tier": "AI Credit Partner",
+        "image": "/sponsors/adaption-ai.png"
+      },
+      {
+        "name": "UptoSkills",
+        "tier": "Internship Partner",
+        "image": "/sponsors/UptoSkills.webp"
+      },
+      {
+        "name": "SkillTune",
+        "tier": "Learning Partner"
+      },
+      {
+        "name": "SNS iHUB",
+        "tier": "Venue Partner"
+      }
+    ],
+    "gallery": [],
+    "showGalleryPlaceholder": true,
+    "winnerProjectIds": [],
+    "hideWinningProjects": true
   },
   {
     id: "bootcamp-hedera-web3",
@@ -939,36 +1096,36 @@ export const BUILT_AT_HACKHERE_PROJECTS = projectsData.map(p => ({
 // =========================================================================
 export const communityFounders = [
   {
-    id: "01",
-    slot: "FOUNDER 01",
-    name: "Ezhil KK",
-    role: "Founder / Co-Founder",
-    image: "/founders/ezhil-kk.jpeg",
-    linkedin: "https://linkedin.com"
+    "id": "01",
+    "slot": "FOUNDER 01",
+    "name": "Ezhil KK",
+    "role": "Founder & CEO",
+    "image": "/founders/ezhil-kk.jpeg",
+    "linkedin": "https://linkedin.com"
   },
   {
-    id: "02",
-    slot: "FOUNDER 02",
-    name: "K Guru Prakash",
-    role: "Co-Founder & CTO",
-    image: "/founders/guru-prakash.jpeg",
-    linkedin: "https://www.linkedin.com/in/k-guru-prakash-9a4184337/"
+    "id": "02",
+    "slot": "FOUNDER 02",
+    "name": "Rithika S",
+    "role": "Co-Founder & COO",
+    "image": "/founders/rithika-s.jpeg",
+    "linkedin": "https://linkedin.com"
   },
   {
-    id: "03",
-    slot: "FOUNDER 03",
-    name: "Rithika S",
-    role: "Founder / Co-Founder",
-    image: "/founders/rithika-s.jpeg",
-    linkedin: "https://linkedin.com"
+    "id": "03",
+    "slot": "FOUNDER 03",
+    "name": "K Guru Prakash",
+    "role": "Co-Founder & CTO",
+    "image": "/founders/guru-prakash.jpeg",
+    "linkedin": "https://www.linkedin.com/in/k-guru-prakash-9a4184337/"
   },
   {
-    id: "04",
-    slot: "FOUNDER 04",
-    name: "Shubaashree",
-    role: "Founder / Co-Founder",
-    image: "/founders/Shubaashree.jpeg",
-    linkedin: "https://linkedin.com"
+    "id": "04",
+    "slot": "FOUNDER 04",
+    "name": "Shubaashree",
+    "role": "Co-Founder & CFO",
+    "image": "/founders/Shubaashree.jpeg",
+    "linkedin": "https://linkedin.com"
   }
 ];
 
@@ -988,78 +1145,87 @@ export const foundingTeamData = communityFounders.map(f => ({
 // TEAM DATA STORE (Exactly 2 Photos per Squad Team)
 // =========================================================================
 export const communityTeams = {
-  tech: [
+  "core": [
     {
-      id: "tech-01",
-      name: "MUGESH BABU",
-      image: ""
+      "id": "core-01",
+      "name": "BHARAT",
+      "image": ""
     },
     {
-      id: "tech-02",
-      name: "HARI PRASANTH",
-      image: ""
-    },
-    {
-      id: "tech-03",
-      name: "THARUN K V",
-      image: ""
-    },
-    {
-      id: "tech-04",
-      name: "P MAGESH",
-      image: ""
+      "id": "core-02",
+      "name": "MUGESH",
+      "image": ""
     }
   ],
-  design: [
+  "tech": [
     {
-      id: "design-01",
-      name: "ELAKIYA",
-      image: ""
+      "id": "tech-02",
+      "name": "HARI PRASANTH",
+      "image": ""
     },
     {
-      id: "design-02",
-      name: "BHARATH",
-      image: ""
+      "id": "tech-03",
+      "name": "THARUN K V",
+      "image": ""
     },
     {
-      id: "design-03",
-      name: "NISHANTH",
-      image: ""
-    },
-    {
-      id: "design-04",
-      name: "SREE SAHANA",
-      image: ""
+      "id": "tech-04",
+      "name": "P MAGESH",
+      "image": ""
     }
   ],
-  fieldWork: [
+  "design": [
     {
-      id: "field-01",
-      name: "HARI PRIYAN",
-      image: ""
+      "id": "design-01",
+      "name": "ELAKIYA",
+      "image": ""
     },
     {
-      id: "field-02",
-      name: "PRADEEP",
-      image: ""
+      "id": "design-02",
+      "name": "RESHMA GABRIELLA",
+      "image": ""
     },
     {
-      id: "field-03",
-      name: "SIDDARTH",
-      image: ""
+      "id": "design-03",
+      "name": "NISHANTH",
+      "image": ""
+    },
+    {
+      "id": "design-04",
+      "name": "SREE SAHANA",
+      "image": ""
     }
   ],
-  media: [],
-  volunteers: []
+  "fieldWork": [
+    {
+      "id": "field-01",
+      "name": "HARI PRIYAN",
+      "image": ""
+    },
+    {
+      "id": "field-02",
+      "name": "PRADEEP",
+      "image": ""
+    },
+    {
+      "id": "field-03",
+      "name": "SIDDARTH",
+      "image": ""
+    }
+  ],
+  "media": [],
+  "volunteers": []
 };
 
 export const teamMembersByCategory = {
+  "CORE TEAM": communityTeams.core,
   "TECHNICAL TEAM": communityTeams.tech,
   "DESIGN TEAM": communityTeams.design,
   "FIELD WORK TEAM": communityTeams.fieldWork
 };
 
 export const TEAM_MEMBERS = [
+  ...communityTeams.core,
   ...communityTeams.tech,
   ...communityTeams.design,
   ...communityTeams.fieldWork
